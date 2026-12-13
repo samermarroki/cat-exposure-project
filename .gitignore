@@ -1,0 +1,9 @@
+data/*.txt
+data/*.csv
+!data/README.md
+tests/FAKE_*
+__pycache__/
+.ipynb_checkpoints/
+# Keep output/*.png so the README images show; regenerate CSVs locally
+output/*.csv
+output/*.json
